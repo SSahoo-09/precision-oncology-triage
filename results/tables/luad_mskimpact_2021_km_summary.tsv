@@ -1,0 +1,4 @@
+stratify_by	group	n	n_events	n_censored	median_os	median_lcl	median_ucl	dropped_reason
+tier	Tier I	85	55	30	38.926	32.712	52.636	NA
+tier	Tier II	0	0	0	NA	NA	NA	EMPTY_STRATUM
+tier	Tier III/None	7	4	3	36.23	17.819	NA	NA

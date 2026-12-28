@@ -1,0 +1,4 @@
+stratify_by	group	n	n_events	n_censored	median_os	median_lcl	median_ucl	dropped_reason
+tier	Tier I	85	55	30	38.926	32.712	52.636	NA
+tier	Tier II	4	2	2	17.819	15.419	NA	NA
+tier	Tier III/None	3	2	1	35.507	34.784	NA	NA

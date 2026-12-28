@@ -1,0 +1,3 @@
+patient_id	os_qc	reason
+TOY_P018	MISSING_MONTHS	OS_MONTHS missing or non-numeric
+TOY_P019	NEGATIVE_MONTHS	OS_MONTHS negative

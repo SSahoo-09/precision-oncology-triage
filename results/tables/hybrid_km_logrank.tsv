@@ -1,0 +1,5 @@
+stratify_by	comparison	chisq	df	p_value	p_adj_BH	note
+tier	global	0.089901638	2	0.9560445	NA	NA
+tier	Tier I vs Tier II	0.0094907312	1	0.92239256	0.92239256	NA
+tier	Tier I vs Tier III/None	0.08721992	1	0.76774166	0.92239256	NA
+tier	Tier II vs Tier III/None	0.058616647	1	0.8086959	0.92239256	NA

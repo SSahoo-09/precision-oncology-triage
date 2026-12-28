@@ -1,0 +1,2 @@
+patient_id	os_qc	reason
+P-0020290	MISSING_STATUS	OS_STATUS missing or not 0:LIVING / 1:DECEASED
