@@ -312,8 +312,12 @@ results/
   figures/               Kaplan–Meier plots (PNG 300 dpi + PDF)
 ```
 
+## Development & AI Usage
+
+This project was built as a translational genomics learning exercise using AI-assisted pair programming (Claude and Gemini) to scaffold the Python/R pipeline architecture, write `pytest` and R test suites, and troubleshoot cross-platform edge cases. All biological rules, clinical tier boundaries, genome-build checks, and survival exclusions were manually reviewed and recorded in `DECISIONS.md`.
+
+
 ## Acknowledgements
 
-Data: cBioPortal for Cancer Genomics and the MSK-IMPACT `luad_mskimpact_2021` study (cite the original study as listed
-on its cBioPortal page). Annotation: [MyVariant.info](https://myvariant.info) (ClinVar, CIViC, COSMIC, CADD, gnomAD,
-dbNSFP, dbSNP). Survival analysis: the R packages `survival`, `survminer` and `ggplot2`.
+Data: [cBioPortal for Cancer Genomics](https://www.cbioportal.org) — *Lung Adenocarcinoma (MSK, 2021)* (`luad_mskimpact_2021`, [cBioPortal study page](https://www.cbioportal.org/study/summary?id=luad_mskimpact_2021); Cerami et al., *Cancer Discovery* 2012; Gao et al., *Science Signaling* 2013; Cheng et al., *J Mol Diagn* 2015). Annotation: [MyVariant.info](https://myvariant.info) (ClinVar, CIViC, COSMIC, CADD, gnomAD, dbNSFP, dbSNP). Survival analysis: the R packages `survival`, `survminer` and `ggplot2`.
+
