@@ -1,7 +1,5 @@
 # PLAN.md: Precision Oncology Resistance & PGx Triage Pipeline
 
-Status: DRAFT, awaiting confirmation. No code is written until this plan is approved.
-
 ## 0. Global conventions (apply to every schema below)
 
 | Topic | Convention |
