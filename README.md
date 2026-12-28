@@ -65,7 +65,7 @@ The pipeline uses:
 | `data_clinical_sample.txt` | Sample-to-patient mapping |
 | `data_sv.txt` | Structural variants and gene fusions (optional) |
 
-Raw cohort files are not redistributed in this repository. Download the study from cBioPortal and place the required files in `data/raw/luad_mskimpact_2021/`.
+Raw cohort files are not redistributed in this repository. Download the study from cBioPortal.
 
 A separate synthetic fixture containing 25 patients provides known expected outcomes for testing. A hybrid cohort combines the real study with explicitly labelled synthetic resistance and PGx records to exercise computational branches that are absent from the original dataset.
 
